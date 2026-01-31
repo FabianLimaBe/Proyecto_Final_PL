@@ -1,0 +1,6 @@
+127.0.0.1 - - [24/Dec/2025:22:15:09 -0500] "GET / HTTP/1.1" 404 688
+0:0:0:0:0:0:0:1 - - [24/Dec/2025:22:15:11 -0500] "GET /Inventario_Ventas/cliente/* HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [24/Dec/2025:22:15:12 -0500] "GET /favicon.ico HTTP/1.1" 404 699
+0:0:0:0:0:0:0:1 - - [24/Dec/2025:22:17:16 -0500] "GET /Inventario_Ventas/cliente/listado HTTP/1.1" 200 26098
+0:0:0:0:0:0:0:1 - - [24/Dec/2025:22:17:20 -0500] "GET /Inventario_Ventas/cliente/nuevo HTTP/1.1" 200 20378
+0:0:0:0:0:0:0:1 - - [24/Dec/2025:22:42:24 -0500] "GET /Inventario_Ventas/cliente/listado HTTP/1.1" 200 26098
