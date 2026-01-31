@@ -16,7 +16,7 @@ public class Cliente {
     private String apellidos;          // Para personas
     private String razonSocial;        // Para empresas
     private String direccion;
-    private String telefono;
+    private String telefonos;
     private String email;
     private String tipoCliente;        // "individual" o "empresa"
     private String estado;             // "activo" o "inactivo"
